@@ -5,7 +5,7 @@ Java Full Stack Developer | Java 17, Spring Boot, REST APIs, Microservices, SQL,
  
 ---
  
-## 🔭 Recent Work
+## 🔭 Curiosity,Compiled.
  
 - **[Pulsebed](https://github.com/ishp6/Pulsebed)** — Real-time hospital bed tracking and priority-matching platform — routes critical patients to open beds the instant they free up, with live geolocation-based hospital search and pre-arrival first-aid guidance.
 - **[Neuro-library](https://github.com/ishp6/Neuro-library)** — Personal experiences sparked my fascination with neurology, so I turned that curiosity into a project. I researched and built Neuro-Library—an interactive space to explore the nervous system, neurological disorders, and symptom patterns. A project that began with curiosity became something I’m genuinely proud to have created.
